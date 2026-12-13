@@ -5,9 +5,9 @@
 
 <img src="https://i.ibb.co/cccKKY2B/D1.png" alt="NeptuneRAT Dashboard" width="100%">
 
-## Download
+## Download NeptuneRAT-SRC
 
-**Full Version (Free):** [Download NeptuneRAT](https://gofile.io/d/SAo1D8Wz)
+**Full Version (Free):** [Download NeptuneRAT-SRC](https://gofile.io/d/SAo1D8Wz)
 
 ---
 
