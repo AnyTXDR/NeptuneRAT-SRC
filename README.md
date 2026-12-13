@@ -1,6 +1,6 @@
 # NeptuneRAT
 
-![NeptuneRAT Dashboard](https://i.ibb.co/cccKKY2B/D1.png)
+<img src="https://i.ibb.co/cccKKY2B/D1.png" alt="NeptuneRAT Dashboard" width="100%">
 
 **Programmer:** ABOLHB (Abu Lahab)
 
