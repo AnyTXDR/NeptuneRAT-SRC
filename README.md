@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="https://i.ibb.co/4nRb2Pfk/Neptune-RATFree-Version-V2.png" alt="NeptuneRAT Logo" height="50">
+  <img src="https://i.ibb.co/4nRb2Pfk/Neptune-RATFree-Version-V2.png" alt="NeptuneRAT Logo" height="35">
   <b style="font-size: 424px; vertical-align: middle;">    NeptuneRAT-SRC</b>
 </p>
 
