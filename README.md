@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://i.ibb.co/4nRb2Pfk/Neptune-RATFree-Version-V2.png" alt="NeptuneRAT Logo" height="35">
-  <span style="font-size: 28px; font-weight: bold; color: white; vertical-align: middle; margin-left: 10px;">NeptuneRAT</span>
+  <img src="https://i.ibb.co/4nRb2Pfk/Neptune-RATFree-Version-V2.png" alt="NeptuneRAT Logo" height="40" style="vertical-align: middle; margin-right: 5px;">
+  <span style="font-size: 30px; font-weight: bold; color: white; vertical-align: middle;">NeptuneRAT</span>
 </div>
 
 <img src="https://i.ibb.co/cccKKY2B/D1.png" alt="NeptuneRAT Dashboard" width="100%">
